@@ -20,7 +20,7 @@ COPY . .
 RUN npm run build
 
 # ---------- Étape 2 : servir le site avec Nginx -----------------------------
-FROM nginx:1.30-alpine
+FROM nginx:1.31-alpine
 
 # L'image officielle est reconstruite moins souvent que les paquets Alpine ne sont
 # corrigés : on applique les correctifs de sécurité publiés depuis (openssl, brotli...).
